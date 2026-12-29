@@ -1,6 +1,8 @@
 # SilverGait
 
-A **multimodal agentic system** for at-home elderly frailty assessment and management in Singapore. Click [here](https://silvergait-production.up.railway.app/) for demo!
+A **multimodal agentic system** for at-home elderly frailty assessment and management in Singapore. Our team placed second at the 2026 AI Innovation Challenge.
+
+[Project walkthrough](https://junwei.ng/projects/silvergait) · [System architecture](https://awpbash.github.io/SilverGait/architecture.html)
 
 <p align="center">
   <img src="demo/hero/chat.png" width="27%" />
