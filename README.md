@@ -1,6 +1,8 @@
 # SilverGait
 
-A **multimodal agentic system** for at-home elderly frailty assessment and management in Singapore. Our team placed second at the 2026 AI Innovation Challenge.
+SilverGait was a phone-based mobility assessment prototype for seniors in Singapore. Our team placed second at the 2026 AI Innovation Challenge.
+
+**Project status** · The project is complete and the hosted demo has been retired. The source, screenshots and architecture notes remain available here.
 
 [Project walkthrough](https://junwei.ng/projects/silvergait) · [System architecture](https://awpbash.github.io/SilverGait/architecture.html)
 
